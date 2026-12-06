@@ -109,10 +109,7 @@ technologies = {
 			always = no
 			if = {
 				limit = { original_tag = CHI }
-				OR = {
-					has_completed_focus = KMT_ITA_friend #完成前置国策：天津警察训练
-					has_tech = early_tractors #早期拖拉机
-				}
+				has_completed_focus = KMT_ITA_friend #完成前置国策：天津警察训练
 			}
 		}
 		enable_equipments = {
@@ -193,7 +190,6 @@ technologies = {
 				limit = { original_tag = CHI }
 				OR = {
 					has_completed_focus = KMT_reach_out_to_france #完成前置国策：对法示好
-					has_tech = early_tractors #早期拖拉机
 				}
 			}
 		}
@@ -273,7 +269,6 @@ technologies = {
 			if = {
 				limit = { original_tag = CHI }
 				has_completed_focus = KMT_invite_foreign_investors #需要完成国策:邀请外国投资者
-				has_tech = early_tractors #早期拖拉机
 			}
 		}
 		enable_equipments = {
@@ -323,10 +318,8 @@ technologies = {
 		allow = {
 			if = {
 				limit = { original_tag = CHI }
-				OR = {
-					has_completed_focus = KMT_mission_to_germany #完成前置国策：加强中德合作
-					has_tech = improved_machine_tools #改良机床
-				}
+				has_completed_focus = KMT_mission_to_germany #完成前置国策：加强中德合作
+				has_tech = quality_control #质量控制
 			}
 		}
 		enable_equipments = {
@@ -501,7 +494,7 @@ technologies = {
 				limit = { original_tag = CHI }
 				OR = {
 					has_completed_focus = KMT_british_cooperation #完成前置国策：英国援助
-					has_tech = improved_machine_tools #改良机床
+					has_tech = quality_control #质量控制
 				}
 			}
 		}
@@ -722,7 +715,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_mg_chi_02_hotchkiss
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1928
 		folder = {
@@ -753,7 +746,7 @@ technologies = {
 			trm_weapon_mg_chi_vickers #维克斯7.7mm水冷重机枪
 			trm_weapon_coax_mg_chi_vickers #维克斯7.7mm水冷重机枪(同轴)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1935
 		folder = {
@@ -787,7 +780,7 @@ technologies = {
 		dependencies = {
 			hmg_2 = 1 #机枪 II型
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1938
 		folder = {
@@ -823,7 +816,7 @@ technologies = {
 			leads_to_tech = tech_trm_weapon_coax_mg_chi_mg34 #毛瑟MG34式7.92mm车载机枪
 			research_cost_coeff = 1
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1936
 		folder = {
@@ -858,7 +851,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_c_chi_KwK20 #莱茵金属KwK30型20mmL/55机关炮
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1937
 		folder = {
@@ -888,7 +881,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_aa_ac_chi_20_flak38
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			antiair2 = 1
 		}
@@ -924,7 +917,7 @@ technologies = {
 			trm_weapon_coax_mg_chi_mg34_x2 #毛瑟MG34式7.92mm机枪(同轴/双联装)
 			trm_weapon_hull_mg_chi_mg34_x1 #毛瑟MG34式7.92mm机枪(航向)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1937
 		folder = {
@@ -962,7 +955,7 @@ technologies = {
 			leads_to_tech = tech_trm_weapon_mg_chi_m2 #勃朗宁M2式12.7mm重机枪
 			research_cost_coeff = 1
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1943
 		folder = {
@@ -994,7 +987,7 @@ technologies = {
 		dependencies = {
 			hmg_4 = 1 #机枪 IV型
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.0
 		start_year = 1944
 		folder = {
@@ -1024,7 +1017,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_c_chi_37_sa18
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.2
 		start_year = 1928
 		folder = {
@@ -1054,7 +1047,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_c_chi_qf3_47
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.2
 		start_year = 1936
 		folder = {
@@ -1084,7 +1077,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_art_chi_75_fk18
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			mntartillery1 = 1
 		}
@@ -1128,7 +1121,7 @@ technologies = {
 			leads_to_tech = tech_trm_weapon_c_chi_45_20k34
 			research_cost_coeff = 1
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1937
 		folder = {
@@ -1162,7 +1155,7 @@ technologies = {
 			leads_to_tech = tech_trm_weapon_c_chi_45_20k38
 			research_cost_coeff = 1
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1938
 		folder = {
@@ -1192,7 +1185,7 @@ technologies = {
 		enable_equipment_modules = {
 			trm_weapon_c_chi_45_20k38
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1939
 		folder = {
@@ -1229,7 +1222,7 @@ technologies = {
 			leads_to_tech = tech_trm_weapon_c_chi_75_m3 #M3型75mmL/40坦克炮
 			research_cost_coeff = 1
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1943
 		folder = {
@@ -1262,7 +1255,7 @@ technologies = {
 		dependencies = {
 			antitank5 = 1 #75mm m.43反坦克炮
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		research_cost = 1.5
 		start_year = 1944
 		folder = {
@@ -1297,7 +1290,7 @@ technologies = {
 			trm_ammo_c_chi_kwk20_HE #Sprgr.39型20mm高爆弹(HE)
 			trm_ammo_c_chi_kwk20_AP #PzGr.40型20mm硬芯穿甲弹(APCR)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			improved_machine_tools = 1 #改良机床
 			smelting_techniques = 1 #改进冶炼技术
@@ -1335,7 +1328,7 @@ technologies = {
 			trm_ammo_c_chi_kwk37_APHE #PzGr.型37mm穿甲榴弹(APHE)
 			trm_ammo_c_chi_kwk37_APCR #PzGr.40型37mm硬芯穿甲弹(APCR)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			improved_machine_tools = 1 #改良机床
 			smelting_techniques = 1 #改进冶炼技术
@@ -1373,7 +1366,7 @@ technologies = {
 			trm_ammo_c_chi_45_aphebc #BR-240型45mm穿甲榴弹弹(APHEBC)	
 			trm_ammo_c_chi_45_apcr #45mm硬芯穿甲弹(APCR)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			advanced_machine_tools = 1 #先进机床
 			steel_industry_ii = 1 #战时钢铁工业
@@ -1412,7 +1405,7 @@ technologies = {
 			trm_ammo_c_chi_75_m61 #M61型75mm被帽风帽穿甲弹(APCBC)
 			trm_ammo_c_chi_75_m48 #M48型75mm高爆弹(HE)
 		}
-		show_equipment_icon = yes
+		# show_equipment_icon = yes  # tech has no equipment -> keep the small item
 		dependencies = {
 			assembly_line_production = 1 #流水线生产
 			steel_industry_iii = 1 #优化战时钢铁工业

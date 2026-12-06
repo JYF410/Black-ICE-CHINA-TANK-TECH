@@ -23126,6 +23126,8 @@ guiTypes = {
 				clicksound = click_default
 			}
 			buttonType = {
+				# 中国坦克页签放回 340 格（多国装甲共用格）
+				# 没树时这里显示黑冰的“+”按钮，选完树后页签出现在同一格
 				position = { x=340 y = 0 }
 				name = "trm_armour_chi_folder_tab" #对应00_technology.txt的“trm_armour_chi_folder”
 				quadTextureSprite = "GFX_chi_tank_folder_tab" #对应GFX文件第2094行
@@ -23157,7 +23159,8 @@ guiTypes = {
 			size = { x = 1 y = 1 }
 			shortcut = "ctrl+shift+TAB"
 		}
-		containerWindowType = { #新增中国国民革命军坦克科技树文件夹
+		#新增中华民国坦克科技树文件夹
+		containerWindowType = {
 			name = "trm_armour_chi_folder" #对应GFX文件2094
 			position = { x=@TECH_X_OFFSET y=47 }
 			size = { width = 100%% height = 100%% }
@@ -23171,50 +23174,29 @@ guiTypes = {
 				name = "Background"
 				quadTextureSprite ="GFX_tiled_window_2b_border"
 			}
-			#中国国民革命军坦克科技树年份坐标
+			#中华民国坦克科技科研树-画布背景大小
 			containerWindowType = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
-				size = { 
-					width = 100%% height = 1820
+				size = {
+					width = 2800 height = 1800
 					min = { width = 100% height = 100% }
 				}
 				clipping = no
 				background = {
 					name = "Background"
-					quadTextureSprite ="GFX_techtree_stripes"
+					quadTextureSprite = "GFX_techtree_stripes"
 				}
 				iconType = {
-					name ="armortech_bg"
+					name = "china_armortech_bg"
 					spriteType = "GFX_armortech_bg"
-					scale = 1.5
-					position = { x=0 y=0 }
+					position = { x = 0 y = 0 }
 					allwaystransparent = yes
 				}
-				#中国国民革命军坦克科技树左侧年份坐标
-				#中国国民革命军坦克科技树右侧年份坐标
-			}
-			containerWindowType = {
-				name = "chi_year_col"
-				position = { x = 1840 y = 50 }
-				size = { width = 220 height = 1820 }
-				orientation = upper_left
+				#中华民国坦克科技树-年份列(左)
 				instantTextBoxType = {
-					name = "chi_year1"
-					position = { x = 0 y = 280 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = { x = 0 y = 0 }
-					text = "1935"
-					maxWidth = 220
-					maxHeight = 145
-					vertical_alignment = centre
-					format = right
-					orientation = "UPPER_LEFT"
-				}
-				instantTextBoxType = {
-					name = "chi_year2"
-					position = { x = 0 y = 420 }
+					name = "china_tank_year_l_1936"
+					position = { x = -100 y = 140 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23226,8 +23208,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year3"
-					position = { x = 0 y = 560 }
+					name = "china_tank_year_l_1937"
+					position = { x = -100 y = 280 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23239,8 +23221,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year4"
-					position = { x = 0 y = 700 }
+					name = "china_tank_year_l_1938"
+					position = { x = -100 y = 420 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23252,8 +23234,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year5"
-					position = { x = 0 y = 840 }
+					name = "china_tank_year_l_1939"
+					position = { x = -100 y = 560 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23265,8 +23247,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year6"
-					position = { x = 0 y = 980 }
+					name = "china_tank_year_l_1940"
+					position = { x = -100 y = 700 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23278,8 +23260,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year7"
-					position = { x = 0 y = 1120 }
+					name = "china_tank_year_l_1941"
+					position = { x = -100 y = 840 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23291,8 +23273,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year8"
-					position = { x = 0 y = 1260 }
+					name = "china_tank_year_l_1942"
+					position = { x = -100 y = 980 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23304,8 +23286,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year9"
-					position = { x = 0 y = 1400 }
+					name = "china_tank_year_l_1943"
+					position = { x = -100 y = 1120 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23317,8 +23299,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year10"
-					position = { x = 0 y = 1540 }
+					name = "china_tank_year_l_1944"
+					position = { x = -100 y = 1260 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23330,8 +23312,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year11"
-					position = { x = 0 y = 1680 }
+					name = "china_tank_year_l_1945"
+					position = { x = -100 y = 1400 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23343,8 +23325,8 @@ guiTypes = {
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "chi_year12"
-					position = { x = 0 y = 1820 }
+					name = "china_tank_year_l_1946"
+					position = { x = -100 y = 1540 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = { x = 0 y = 0 }
@@ -23355,37 +23337,177 @@ guiTypes = {
 					format = right
 					orientation = "UPPER_LEFT"
 				}
-			}
-			#中国国民革命军坦克科技树抬头标题
-			containerWindowType = {
-				name = "us_subtitles"
-				position = { x = 0 y = 172 }			
-				orientation = upper_left
+				#中华民国坦克科技树-年份列(右)
+				instantTextBoxType = {
+					name = "china_tank_year_r_1936"
+					position = { x = 2500 y = 140 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1936"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1937"
+					position = { x = 2500 y = 280 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1937"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1938"
+					position = { x = 2500 y = 420 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1938"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1939"
+					position = { x = 2500 y = 560 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1939"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1940"
+					position = { x = 2500 y = 700 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1940"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1941"
+					position = { x = 2500 y = 840 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1941"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1942"
+					position = { x = 2500 y = 980 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1942"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1943"
+					position = { x = 2500 y = 1120 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1943"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1944"
+					position = { x = 2500 y = 1260 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1944"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1945"
+					position = { x = 2500 y = 1400 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1945"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "china_tank_year_r_1946"
+					position = { x = 2500 y = 1540 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = { x = 0 y = 0 }
+					text = "1946"
+					maxWidth = 220
+					maxHeight = 145
+					vertical_alignment = centre
+					format = right
+					orientation = "UPPER_LEFT"
+				}
+				#中华民国坦克科技树-顶部标题
 				instantTextBoxType = {
 					name = "chi_subtitle_panzer"
 					position = { x = 1275 y = -120  }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "中国国民革命军坦克科技树"
+					text = "CHI_tank_chassis"
 					maxWidth = 500
 					maxHeight = 62
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
 				instantTextBoxType = {
-					name = "us_subtitles"
-					position = { x = 210 y = -100 }
+					name = "chi_subtitle_panzer"
+					position = { x = 0 y = -100 }
 					textureFile = "" 
 					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "坦克改装配件"
+					borderSize = {x = 0 y = 5}
+					text = "CHI_tank_weapons"
 					maxWidth = 500
 					maxHeight = 62
 					format = centre
 					orientation = "UPPER_LEFT"
 				}
 			}
+			#中华民国坦克科技树-科技图标（大）
 			gridboxtype = {
 				name = "tech_trm_tankette_tank_chassis_chi_cv33_tree"
 				position = { x = 190 y = 172 }
@@ -23476,10 +23598,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-			
-			# Chassis
-
-			# Weapons 新增中国国民革命军坦克武器科技树分支
+			#中华民国坦克科技树-科技图标（小）
 			#哈奇开斯M1914型8mm重机枪
 			gridboxtype = {
 				name = "tech_trm_weapon_mg_chi_02_hotchkiss_tree"
@@ -24241,6 +24360,7 @@ guiTypes = {
 		}
 
 	}	
+
 	containerWindowType = {
 		name = "techtree_tank_techs_folder_item"
 		position = { x=-66 y=-7 }

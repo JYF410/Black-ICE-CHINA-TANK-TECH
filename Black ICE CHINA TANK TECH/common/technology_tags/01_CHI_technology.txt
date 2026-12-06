@@ -2,18 +2,12 @@ technology_folders = {
 #### CHI ####
 	trm_armour_chi_folder = { #科技树图标对应GUI文件第24709行
 		ledger = army
-		available = { 
+		# 只在拿到 CHI_armor 之后才出现（开局没有中国坦克页，由“+”面板七选一授予）
+		available = {
 			has_country_flag = CHI_armor
 		}
 	}
-	trm_armour_minor_generic_folder = {
-		ledger = army
-		available = {
-			always = no
-			NOT = {
-				has_country_flag = CHI_armor #新增中国国民革命军坦克
-			}
-		}
-	}
+	# 不再覆盖 BI 自己的 trm_armour_minor_generic_folder 注册（R7）：
+	# 黑冰那版本来就是 always = no，重写别人的文件夹注册会让该页只剩角标图层。
 }
 ### EOF ###

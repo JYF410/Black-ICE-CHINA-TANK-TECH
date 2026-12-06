@@ -38,6 +38,12 @@ spriteTypes = {
 		pause_on_loop = 0.0
 	}
 
+	### 事件配图
+	spriteType = {
+		name = "GFX_chi_armor_tip"
+		texturefile = "gfx/event_pictures/chi_armor_tip.dds"
+	}
+
 	#######################
 	### CHI-folders ###
 	## CHI Armor ##

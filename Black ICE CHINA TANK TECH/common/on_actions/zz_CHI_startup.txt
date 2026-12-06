@@ -1,0 +1,14 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = chi_tank_arrays_loaded } }
+				set_global_flag = chi_tank_arrays_loaded
+				CHI = {
+					load_oob = zz_CHI_research_array_generation
+					# 不再在开局授予 CHI_armor：中国坦克页必须由“+”面板七选一解锁
+				}
+			}
+		}
+	}
+}

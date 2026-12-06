@@ -1,8 +1,0 @@
-# CHI_armor is granted through the armour-request tab instead of at startup.
-# (conditions: ROOT is CHI + focus KMT_the_big_rear_concept + tech basic_machine_tools)
-on_actions = {
-	on_startup = {
-		effect = {
-		}
-	}
-}
