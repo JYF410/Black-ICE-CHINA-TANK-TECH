@@ -8,11 +8,9 @@ sp_land_CHI_panzer2a_tanks = {
 	breakthrough_cost = {
 		specialization_land = 1
 	}
-	available = { 
+	available = {
 		FROM = {
-			has_completed_focus = KMT_mission_to_germany #完成前置国策：派遣使团赴德
-			has_tech = armor_industry
-			has_tech = vehicle_industry
+			has_tech = tech_trm_light_tank_chassis_chi_panzer1a #已研发I号坦克A型
 		}
 	}
 	resource_cost = {
