@@ -185,11 +185,6 @@ spriteTypes = { #引用文件common\units\equipment\modules\01_tank_modules
 		name = "GFX_SMI_trm_weapon_aa_ac_chi_20_flak38"
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_autoloader.dds"
 	}
-	#毛瑟MG34式7.92mm机枪(同轴)
-	spriteType = {
-		name = "GFX_SMI_trm_weapon_coax_mg_chi_mg34_x1"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/EMI_tank_small_main_armament.dds"
-	}
 	#20mm弹药
 	spriteType = {
 		name = "GFX_SMI_trm_ammo_ac_chi_20_kwk30"

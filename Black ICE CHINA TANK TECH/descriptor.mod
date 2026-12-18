@@ -1,13 +1,11 @@
-version="2.6"
+version="2.7"
 tags={
 	"Gameplay"
 	"Historical"
 }
 dependencies={
 	"Blackice HOI IV TEST"
-	"BlackICE Event-GFX"
 	"黑冰测试版 内核汉化"
-	"黑冰：东亚重置"
 	"黑冰模型丰富 BlackICE more model"
 	"BlackICE Aircraft Designer"
 }

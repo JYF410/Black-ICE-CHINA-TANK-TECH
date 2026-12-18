@@ -191,6 +191,7 @@ scripted_gui = {
 						CHI = {
 							tank_assembly > 7
 							engine_assembly > 7
+						}
 						CHI = {
 							or = {
 								has_completed_focus = KMT_mission_to_the_us

@@ -94,11 +94,8 @@ technologies = {
 			armor_tech_special
 		}
 	}
-    #潜渡设备
+	#潜渡设备
 	tech_trm_special_tauchpanzer_chi = {
-		allow = {
-			always = no
-		}
 		enable_equipment_modules = {
 			trm_special_tauchpanzer
 		}

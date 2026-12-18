@@ -106,7 +106,6 @@ technologies = {
 	#菲亚特CV-33
 	tech_trm_tankette_tank_chassis_chi_cv33 = {
 		allow = {
-			always = no
 			if = {
 				limit = { original_tag = CHI }
 				has_completed_focus = KMT_ITA_friend #完成前置国策：天津警察训练
@@ -116,7 +115,8 @@ technologies = {
 			trm_tankette_tank_chassis_chi_cv33 #引用文件trm_tank_chassis_tankette_CHI
 		}
 		enable_equipment_modules = { #研发后可用的坦克武器/配件
-			#
+			trm_tankette_tank_chi_cardenloyd_casemate
+			trm_tankette_tank_chi_vcl_turret
 		}
 		path = {
 			leads_to_tech = tech_trm_tankette_tank_chassis_chi_cv35
@@ -148,14 +148,12 @@ technologies = {
 	}
 	#菲亚特CV-35
 	tech_trm_tankette_tank_chassis_chi_cv35 = {
-		allow = {
-			always = no
-		}
 		enable_equipments = {
 			trm_tankette_tank_chassis_chi_cv35 #引用文件trm_tank_chassis_tankette_CHI
 		}
 		enable_equipment_modules = { #研发后可用的坦克武器/配件
-			#
+			trm_tankette_tank_chi_cardenloyd_casemate
+			trm_tankette_tank_chi_vcl_turret
 		}
 		show_equipment_icon = yes
 		research_cost = 1.2
@@ -185,7 +183,6 @@ technologies = {
 	#雷诺UE
 	tech_trm_tankette_tank_chassis_chi_ue = {
 		allow = {
-			always = no
 			if = {
 				limit = { original_tag = CHI }
 				OR = {
@@ -197,7 +194,8 @@ technologies = {
 			trm_tankette_tank_chassis_chi_ue #引用文件trm_tank_chassis_tankette_CHI
 		}
 		enable_equipment_modules = { #研发后可用的坦克武器/配件
-			#
+			trm_tankette_tank_chi_cardenloyd_casemate
+			trm_tankette_tank_chi_vcl_turret
 		}
 		path = {
 			leads_to_tech = tech_trm_light_tank_chassis_chi_zb_1
@@ -229,14 +227,12 @@ technologies = {
 	}
 	#雷诺ZB
 	tech_trm_light_tank_chassis_chi_zb_1 = {
-		allow = {
-			always = no
-		}
 		enable_equipments = {
 			trm_light_tank_chassis_chi_zb_1 #引用文件\common\units\equipment\trm_tank_chassis_light
 		}
 		enable_equipment_modules = { #研发后可用的坦克武器/配件
-			#
+			trm_light_tank_chi_ft17_turret_1
+			trm_light_tank_chi_ft17_turret_2
 		}
 		show_equipment_icon = yes
 		research_cost = 1.2

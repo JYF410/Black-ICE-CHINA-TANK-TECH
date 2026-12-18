@@ -470,6 +470,16 @@ entity = {
 	name = "CHI_trm_tankette_armor_2_entity_snow"
 }
 
+#雷诺UE（暂用CV33模型占位）
+entity = {
+	clone = "CHI_trm_tankette_armor_1_entity"
+	name = "CHI_trm_tankette_armor_3_entity"
+}
+entity = {
+	clone = "CHI_trm_tankette_armor_1_entity_snow"
+	name = "CHI_trm_tankette_armor_3_entity_snow"
+}
+
 #雷诺ZB
 entity = {
 	name = "CHI_trm_light_armor_2_entity"

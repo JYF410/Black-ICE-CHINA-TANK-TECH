@@ -162,3 +162,32 @@
 
  # General
  trm_tank_construction_fast_desc: "Prioritize rapid assembly and deployment despite severe resource shortages."
+
+# Additional CHI module category titles (added)
+ EQ_MOD_CAT_trm_ammo_ac_chi_20_kwk30_TITLE: "20mm Ammunition"
+ EQ_MOD_CAT_trm_ammo_c_chi_37_kwk36_TITLE: "37mm Ammunition"
+ EQ_MOD_CAT_trm_ammo_c_chi_kwk20_AP_TITLE: "20mm APCR"
+ EQ_MOD_CAT_trm_ammo_c_chi_kwk20_HE_TITLE: "20mm HE"
+ EQ_MOD_CAT_trm_ammo_c_chi_kwk37_APCR_TITLE: "37mm APCR"
+ EQ_MOD_CAT_trm_ammo_c_chi_kwk37_APHE_TITLE: "37mm APHE"
+ EQ_MOD_CAT_trm_light_tank_chi_m5_turret_TITLE: "M5 Electric Turret"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_aa_open_TITLE: "Panzer II Open AA Mount"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_superstructure_open_TITLE: "Panzer II Superstructure"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2a_turret_TITLE: "Panzer II Autocannon Turret"
+ EQ_MOD_CAT_trm_special_aamg_chi_m1919_TITLE: "Browning M1919 AA MG"
+ EQ_MOD_CAT_trm_special_offset_mg_chi_TITLE: "DT MG (AA)"
+ EQ_MOD_CAT_trm_special_schwimmpanzer_chi_TITLE: "Amphibious Floatation Gear"
+ EQ_MOD_CAT_trm_weapon_aa_ac_chi_20_flak38_TITLE: "20mm ST-5 Autocannon"
+ EQ_MOD_CAT_trm_weapon_c_chi_KwK20_TITLE: "20mm KwK 30 L/55"
+ EQ_MOD_CAT_trm_weapon_c_chi_KwK37_TITLE: "37mm KwK 36 L/45"
+ EQ_MOD_CAT_trm_weapon_coax_mg_chi_TITLE: "DT MG (Coaxial)"
+ EQ_MOD_CAT_trm_weapon_coax_mg_chi_mg34_x1_TITLE: "MG 34 (Coaxial)"
+ EQ_MOD_CAT_trm_weapon_hull_mg_chi_TITLE: "DT MG (Hull)"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer1a_turret_TITLE: "Panzer I MG Turret"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_turret_TITLE: "Panzer II Turret"
+ EQ_MOD_CAT_trm_medium_tank_chi_m4_turret_TITLE: "M4 Cast Turret"
+ EQ_MOD_CAT_trm_medium_tank_chi_panzer3a_turret_TITLE: "Panzer III Turret"
+
+# CHI special equipment module text (added)
+ trm_special_schwimmpanzer_chi: "Amphibious Floatation Gear"
+ trm_special_schwimmpanzer_chi_desc: "Floatation gear that allows a tankette to cross water."

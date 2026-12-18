@@ -80,6 +80,61 @@ equipments = {
 		archetype = trm_light_tank_chassis
 		priority = 5002
 		visual_level = 2 #重要！用于定义模型名称“CHI_trm_light_armor_X_entity”的优先级！
+		module_slots = {
+			fixed_trm_tank_turret_slot = {
+				required = yes
+				allowed_module_categories = {
+					trm_light_tank_chi_ft17_turret
+					trm_light_tank_chi_ft17_turret_gun
+				}
+			}
+			fixed_trm_tank_main_gun_slot = inherit
+			fixed_trm_tank_ammunition_slot = inherit
+			fixed_trm_tank_coax_gun_slot = inherit
+			fixed_trm_tank_hull_gun_slot = {
+				required = no
+				allowed_module_categories = {
+				}
+			}
+			fixed_trm_tank_engine_slot = {
+				required = yes
+				allowed_module_categories = {
+					trm_engine_renault_G_0035
+					trm_engine_krupp_G_0060
+					trm_engine_ESTB_G_0088
+				}
+			}
+			fixed_trm_tank_transmission_slot = inherit
+			fixed_trm_tank_gearbox_slot = inherit
+			fixed_trm_tank_suspension_slot = inherit
+			fixed_trm_tank_armor_thickness_slot = {
+				required = yes
+				allowed_module_categories = {
+					trm_armour_006
+					trm_armour_009
+					trm_armour_012
+					trm_armour_015
+					trm_armour_020
+				}
+			}
+			fixed_trm_tank_armor_design_slot = {
+				required = yes
+				allowed_module_categories = {
+					trm_armour_design_light_basic
+				}
+			}
+			fixed_trm_tank_armor_distribution_slot = inherit
+			fixed_trm_tank_armor_construction_slot = inherit
+			fixed_trm_tank_armor_construction_turret_slot = inherit
+			fixed_trm_tank_radio_slot = inherit
+			fixed_trm_tank_ergonomics_slot = inherit
+			fixed_trm_tank_construction_slot = inherit
+			special_type_slot_1 = inherit
+			special_type_slot_2 = inherit
+			special_type_slot_3 = inherit
+			special_type_slot_4 = inherit
+			special_type_slot_5 = inherit
+		}
 	}
 	################################################################################################################
 	##维克斯Mk.E型底盘
@@ -87,7 +142,6 @@ equipments = {
 		derived_variant_name = trm_light_tank_equipment_chi_vickers_mke
 		year = 1936
 		archetype = trm_light_tank_chassis
-		parent = trm_light_tank_chassis_chi_vickers_mke
 		priority = 5003
 		visual_level = 3 #重要！用于定义模型名称“CHI_trm_light_armor_X_entity”的优先级！
 		module_slots = {
@@ -510,8 +564,6 @@ equipments = {
 		derived_variant_name = trm_light_tank_equipment_chi_m3a3 #引用文件trm_armour_chi
 		year = 1943
 		archetype = trm_light_tank_chassis
-		parent = trm_light_tank_chassis_chi_m3a3
-		family = trm_light_tank_chassis_chi_m3a3
 		priority = 5007
 		visual_level = 7 #重要！用于定义模型名称“CHI_trm_light_armor_X_entity”的优先级！
 		module_slots = {

@@ -153,6 +153,11 @@ sp_land_CHI_trm_weapon_c_chi_KwK20 = {
 			artillery_production = 2
 		}
 	}
+	available = {
+		FROM = {
+			original_tag = CHI
+		}
+	}
 	project_output = {
 		country_effects = {
 			custom_override_tooltip = {	
@@ -195,6 +200,11 @@ sp_land_CHI_trm_weapon_c_chi_KwK37 = {
 			steel = 9
 			chromium = 6
 			artillery_production = 3
+		}
+	}
+	available = {
+		FROM = {
+			original_tag = CHI
 		}
 	}
 	project_output = {

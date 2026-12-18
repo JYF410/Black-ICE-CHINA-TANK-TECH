@@ -1,6 +1,6 @@
-﻿#国民党坦克设计面板名称汉化
+﻿l_simp_chinese:
+#国民党坦克设计面板名称汉化
 #对应common\units\equipment\modules\01_tank_modules和common\units\equipment\trm_tank_chassis_light_CHI
-l_simp_chinese:
  trm_light_tank_chi_ft17_turret_1: "FT-17机枪塔"
  trm_light_tank_chi_ft17_turret_1_desc: "FT-17机枪塔(手动)"
  trm_light_tank_chi_ft17_turret_2: "FT-17炮塔"
@@ -97,10 +97,10 @@ l_simp_chinese:
  EQ_MOD_CAT_trm_light_tank_chi_panzer2a_turret_TITLE: "II号坦克机炮塔(手动)"
  trm_light_tank_chi_panzer2c_superstructure_open: "II号坦克上部结构"
  trm_light_tank_chi_panzer2c_superstructure_open_desc: "可安装：\n莱茵金属KwK36型37mmL/45坦克炮\n克虏伯FK18型75mmL/26野战炮"
- EQ_MOD_CAT_trm_light_tank_chi_panzer2_superstructure_open_TITLE: "可安装：\nKwK36型37mmL/45坦克炮\nFK18型75mmL/26野战炮"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_superstructure_open_TITLE: "II号坦克上部结构"
  trm_light_tank_chi_panzer2c_aa_open: "II号坦克开放式防空炮架"
  trm_light_tank_chi_panzer2c_aa_open_desc: "可安装：\n苏罗通ST-5型20mm机关炮"
- EQ_MOD_CAT_trm_light_tank_chi_panzer2_aa_open_TITLE: "可安装：\n苏罗通ST-5型20mm机关炮
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_aa_open_TITLE: "II号坦克开放式防空炮架"
  trm_weapon_c_chi_KwK20: "KwK30型20mmL/55机关炮"
  trm_weapon_c_chi_KwK20_desc: "莱茵金属KwK30型20mmL/55机关炮"
  trm_weapon_aa_ac_chi_20_flak38: "ST-5型20mm机关炮"
@@ -176,3 +176,9 @@ l_simp_chinese:
  trm_engine_chrysler_RG_0425_desc: "克莱斯勒A57型30L四冲程汽油发动机"
 
  trm_tank_construction_fast_desc: "在生产资源匮乏的状态下进行生产"
+
+# 补齐的模块类别标题
+ EQ_MOD_CAT_trm_light_tank_chi_panzer1a_turret_TITLE: "I号坦克机枪塔"
+ EQ_MOD_CAT_trm_light_tank_chi_panzer2_turret_TITLE: "II号坦克炮塔"
+ EQ_MOD_CAT_trm_medium_tank_chi_m4_turret_TITLE: "M4铸造炮塔"
+ EQ_MOD_CAT_trm_medium_tank_chi_panzer3a_turret_TITLE: "III号坦克炮塔"
