@@ -67,9 +67,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1936
@@ -105,9 +103,7 @@ technologies = {
 			trm_special_tauchpanzer
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1940
@@ -140,9 +136,7 @@ technologies = {
 			trm_special_cupola
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1942
@@ -190,9 +184,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.6
 		start_year = 1939
@@ -234,9 +226,7 @@ technologies = {
 			research_cost_coeff = 1.5
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 2.0
 		start_year = 1941
@@ -270,9 +260,7 @@ technologies = {
 			#
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 99999
 		start_year = 1945
@@ -313,9 +301,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1939
@@ -363,9 +349,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1941
@@ -399,6 +383,9 @@ technologies = {
 	}
 	#铸造结构
 	tech_trm_armour_construction_cast_chi = {
+		allow_branch = {
+			CHI_armor_tech_visible = yes
+		}
 		allow = {
 			has_tech = steel_industry_iii #优化战时钢铁工业
 			has_tech = assembly_line_production #流水线生产
@@ -438,6 +425,9 @@ technologies = {
 	}
 	#改良铸造
 	tech_trm_armour_construction_cast_improved_chi = {
+		allow_branch = {
+			CHI_armor_tech_visible = yes
+		}
 		allow = {
 			has_tech = modern_machine_tools #优化战时钢铁工业
 			has_tech = armor_industry3 #大型坦克工厂
@@ -490,9 +480,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1936
@@ -534,9 +522,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1939
@@ -581,9 +567,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1941
@@ -625,9 +609,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1943
@@ -664,9 +646,7 @@ technologies = {
 			trm_engine_chrysler_RG_0425 #克莱斯勒A57型30L四冲程汽油发动机(425hp)
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1945
@@ -708,9 +688,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1937
@@ -746,9 +724,7 @@ technologies = {
 			research_cost_coeff = 1.5
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1943
@@ -780,9 +756,7 @@ technologies = {
 			#
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 99999
 		start_year = 1945
@@ -822,9 +796,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1938
@@ -861,9 +833,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1940
@@ -896,9 +866,7 @@ technologies = {
 			trm_transmission_double_differential_rear
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1942
@@ -937,9 +905,7 @@ technologies = {
 			trm_ergonomics_heavy_standard
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.1
 		start_year = 1940
@@ -979,9 +945,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1942
@@ -1020,9 +984,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1939
@@ -1054,9 +1016,7 @@ technologies = {
 			trm_suspension_torsion_double
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.2
 		start_year = 1941
@@ -1097,9 +1057,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.0
 		start_year = 1938
@@ -1138,9 +1096,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.0
 		start_year = 1940
@@ -1175,9 +1131,7 @@ technologies = {
 			trm_tank_construction_streamlined
 		}
 		allow_branch = {
-			OR = {
-				original_tag = CHI
-			}
+			CHI_armor_tech_visible = yes
 		}
 		research_cost = 1.0
 		start_year = 1942

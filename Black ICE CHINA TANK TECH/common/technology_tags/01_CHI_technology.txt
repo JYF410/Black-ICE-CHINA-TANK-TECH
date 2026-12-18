@@ -4,7 +4,7 @@ technology_folders = {
 		ledger = army
 		# 只在拿到 CHI_armor 之后才出现（开局没有中国坦克页，由“+”面板七选一授予）
 		available = {
-			has_country_flag = CHI_armor
+			CHI_armor_tech_visible = yes
 		}
 	}
 	# 不再覆盖 BI 自己的 trm_armour_minor_generic_folder 注册（R7）：

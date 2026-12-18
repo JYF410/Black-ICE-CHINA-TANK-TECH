@@ -445,7 +445,7 @@ instant_effect = {
 	add_to_array = { global.trm_armour_chi_folder = token:tech_trm_ammo_c_chi_75_m3 }
 
 	#浮渡装置
-	add_to_array = { global.tank_techs_folder = token:tech_trm_special_schwimmpanzer_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_special_schwimmpanzer_chi }
 	set_variable = { global.tech_x@tech_trm_special_schwimmpanzer_chi = 902 }
 	set_variable = { global.tech_y@tech_trm_special_schwimmpanzer_chi = 580 }
 	set_variable = { global.tech_cost@tech_trm_special_schwimmpanzer_chi = 108 }
@@ -456,7 +456,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_special_schwimmpanzer_chi }
 
 	#潜渡装置
-	add_to_array = { global.tank_techs_folder = token:tech_trm_special_tauchpanzer_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_special_tauchpanzer_chi }
 	set_variable = { global.tech_x@tech_trm_special_tauchpanzer_chi = 902 }
 	set_variable = { global.tech_y@tech_trm_special_tauchpanzer_chi = 1140 }
 	set_variable = { global.tech_cost@tech_trm_special_tauchpanzer_chi = 108 }
@@ -467,7 +467,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_special_tauchpanzer_chi }
 
 	#指挥塔
-	add_to_array = { global.tank_techs_folder = token:tech_trm_special_cupola_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_special_cupola_chi }
 	set_variable = { global.tech_x@tech_trm_special_cupola_chi = 972 }
 	set_variable = { global.tech_y@tech_trm_special_cupola_chi = 1420 }
 	set_variable = { global.tech_cost@tech_trm_special_cupola_chi = 108 }
@@ -478,7 +478,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_special_cupola_chi }
 
 	#部分倾斜装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_design_partial_sloped_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_design_partial_sloped_chi }
 	set_variable = { global.tech_x@tech_trm_armour_design_partial_sloped_chi = 1252 }
 	set_variable = { global.tech_y@tech_trm_armour_design_partial_sloped_chi = 1000 }
 	set_variable = { global.tech_cost@tech_trm_armour_design_partial_sloped_chi = 144 }
@@ -489,10 +489,9 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_design_partial_sloped_chi }
 
 	#倾斜装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_design_sloped_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_design_sloped_chi }
 	set_variable = { global.tech_x@tech_trm_armour_design_sloped_chi = 1252 }
 	set_variable = { global.tech_y@tech_trm_armour_design_sloped_chi = 1280 }
-	add_to_array = { global.tech_unlocks@tech_trm_armour_design_sloped_chi = token:trm_armour_design_sloped }
 	set_variable = { global.tech_cost@tech_trm_armour_design_sloped_chi = 180 }
 	set_variable = { global.tech_date@tech_trm_armour_design_sloped_chi = 1941 }
 	set_variable = { global.tech_small@tech_trm_armour_design_sloped_chi = 1 }
@@ -501,7 +500,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_design_sloped_chi }
 
 	#NA(占位)
-	add_to_array = { global.tank_techs_folder = token:tech_trm_NA_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_NA_chi }
 	set_variable = { global.tech_x@tech_trm_NA_chi = 1252 }
 	set_variable = { global.tech_y@tech_trm_NA_chi = 1840 }
 	set_variable = { global.tech_cost@tech_trm_NA_chi = 8999910 }
@@ -512,7 +511,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_NA_chi }
 
 	#焊接装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_construction_welded_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_construction_welded_chi }
 	set_variable = { global.tech_x@tech_trm_armour_construction_welded_chi = 1392 }
 	set_variable = { global.tech_y@tech_trm_armour_construction_welded_chi = 1000 }
 	set_variable = { global.tech_cost@tech_trm_armour_construction_welded_chi = 108 }
@@ -523,7 +522,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_construction_welded_chi }
 
 	#部分铸造装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_construction_cast_partial_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_construction_cast_partial_chi }
 	set_variable = { global.tech_x@tech_trm_armour_construction_cast_partial_chi = 1392 }
 	set_variable = { global.tech_y@tech_trm_armour_construction_cast_partial_chi = 1280 }
 	set_variable = { global.tech_cost@tech_trm_armour_construction_cast_partial_chi = 108 }
@@ -534,7 +533,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_construction_cast_partial_chi }
 
 	#铸造装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_construction_cast_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_construction_cast_chi }
 	set_variable = { global.tech_x@tech_trm_armour_construction_cast_chi = 1392 }
 	set_variable = { global.tech_y@tech_trm_armour_construction_cast_chi = 1560 }
 	set_variable = { global.tech_cost@tech_trm_armour_construction_cast_chi = 108 }
@@ -545,7 +544,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_construction_cast_chi }
 
 	#改进铸造装甲
-	add_to_array = { global.tank_techs_folder = token:tech_trm_armour_construction_cast_improved_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_armour_construction_cast_improved_chi }
 	set_variable = { global.tech_x@tech_trm_armour_construction_cast_improved_chi = 1392 }
 	set_variable = { global.tech_y@tech_trm_armour_construction_cast_improved_chi = 1840 }
 	set_variable = { global.tech_cost@tech_trm_armour_construction_cast_improved_chi = 144 }
@@ -556,7 +555,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_armour_construction_cast_improved_chi }
 
 	#基础汽油发动机
-	add_to_array = { global.tank_techs_folder = token:tech_trm_engine_gasoline_basic_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_engine_gasoline_basic_chi }
 	set_variable = { global.tech_x@tech_trm_engine_gasoline_basic_chi = 1532 }
 	set_variable = { global.tech_y@tech_trm_engine_gasoline_basic_chi = 580 }
 	set_variable = { global.tech_cost@tech_trm_engine_gasoline_basic_chi = 108 }
@@ -567,7 +566,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_engine_gasoline_basic_chi }
 
 	#战间期汽油发动机
-	add_to_array = { global.tank_techs_folder = token:tech_trm_engine_gasoline_interwar_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_engine_gasoline_interwar_chi }
 	set_variable = { global.tech_x@tech_trm_engine_gasoline_interwar_chi = 1532 }
 	set_variable = { global.tech_y@tech_trm_engine_gasoline_interwar_chi = 1000 }
 	set_variable = { global.tech_cost@tech_trm_engine_gasoline_interwar_chi = 108 }
@@ -578,7 +577,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_engine_gasoline_interwar_chi }
 
 	#改进汽油发动机
-	add_to_array = { global.tank_techs_folder = token:tech_trm_engine_gasoline_improved_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_engine_gasoline_improved_chi }
 	set_variable = { global.tech_x@tech_trm_engine_gasoline_improved_chi = 1532 }
 	set_variable = { global.tech_y@tech_trm_engine_gasoline_improved_chi = 1280 }
 	set_variable = { global.tech_cost@tech_trm_engine_gasoline_improved_chi = 108 }
@@ -589,7 +588,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_engine_gasoline_improved_chi }
 
 	#战间期星型发动机
-	add_to_array = { global.tank_techs_folder = token:tech_trm_engine_radial_interwar_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_engine_radial_interwar_chi }
 	set_variable = { global.tech_x@tech_trm_engine_radial_interwar_chi = 1532 }
 	set_variable = { global.tech_y@tech_trm_engine_radial_interwar_chi = 1560 }
 	set_variable = { global.tech_cost@tech_trm_engine_radial_interwar_chi = 108 }
@@ -600,7 +599,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_engine_radial_interwar_chi }
 
 	#改进星型发动机
-	add_to_array = { global.tank_techs_folder = token:tech_trm_engine_radial_improved_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_engine_radial_improved_chi }
 	set_variable = { global.tech_x@tech_trm_engine_radial_improved_chi = 1532 }
 	set_variable = { global.tech_y@tech_trm_engine_radial_improved_chi = 1840 }
 	set_variable = { global.tech_cost@tech_trm_engine_radial_improved_chi = 108 }
@@ -611,7 +610,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_engine_radial_improved_chi }
 
 	#标准变速箱
-	add_to_array = { global.tank_techs_folder = token:tech_trm_gearbox_standard_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_gearbox_standard_chi }
 	set_variable = { global.tech_x@tech_trm_gearbox_standard_chi = 1672 }
 	set_variable = { global.tech_y@tech_trm_gearbox_standard_chi = 720 }
 	set_variable = { global.tech_cost@tech_trm_gearbox_standard_chi = 108 }
@@ -622,7 +621,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_gearbox_standard_chi }
 
 	#高级变速箱
-	add_to_array = { global.tank_techs_folder = token:tech_trm_gearbox_advanced_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_gearbox_advanced_chi }
 	set_variable = { global.tech_x@tech_trm_gearbox_advanced_chi = 1672 }
 	set_variable = { global.tech_y@tech_trm_gearbox_advanced_chi = 1560 }
 	set_variable = { global.tech_cost@tech_trm_gearbox_advanced_chi = 108 }
@@ -633,7 +632,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_gearbox_advanced_chi }
 
 	#NA(占位)
-	add_to_array = { global.tank_techs_folder = token:tech_trm_NA_chi_2 }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_NA_chi_2 }
 	set_variable = { global.tech_x@tech_trm_NA_chi_2 = 1672 }
 	set_variable = { global.tech_y@tech_trm_NA_chi_2 = 1840 }
 	set_variable = { global.tech_cost@tech_trm_NA_chi_2 = 8999910 }
@@ -644,7 +643,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_NA_chi_2 }
 
 	#双联传动
-	add_to_array = { global.tank_techs_folder = token:tech_trm_transmission_twin_transmission_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_transmission_twin_transmission_chi }
 	set_variable = { global.tech_x@tech_trm_transmission_twin_transmission_chi = 1812 }
 	set_variable = { global.tech_y@tech_trm_transmission_twin_transmission_chi = 860 }
 	set_variable = { global.tech_cost@tech_trm_transmission_twin_transmission_chi = 108 }
@@ -655,7 +654,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_transmission_twin_transmission_chi }
 
 	#差速传动
-	add_to_array = { global.tank_techs_folder = token:tech_trm_transmission_differential_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_transmission_differential_chi }
 	set_variable = { global.tech_x@tech_trm_transmission_differential_chi = 1812 }
 	set_variable = { global.tech_y@tech_trm_transmission_differential_chi = 1140 }
 	set_variable = { global.tech_cost@tech_trm_transmission_differential_chi = 108 }
@@ -666,7 +665,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_transmission_differential_chi }
 
 	#双差速传动
-	add_to_array = { global.tank_techs_folder = token:tech_trm_transmission_double_differential_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_transmission_double_differential_chi }
 	set_variable = { global.tech_x@tech_trm_transmission_double_differential_chi = 1812 }
 	set_variable = { global.tech_y@tech_trm_transmission_double_differential_chi = 1420 }
 	set_variable = { global.tech_cost@tech_trm_transmission_double_differential_chi = 108 }
@@ -677,7 +676,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_transmission_double_differential_chi }
 
 	#标准人机工效
-	add_to_array = { global.tank_techs_folder = token:tech_trm_ergonomics_standard_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_ergonomics_standard_chi }
 	set_variable = { global.tech_x@tech_trm_ergonomics_standard_chi = 1812 }
 	set_variable = { global.tech_y@tech_trm_ergonomics_standard_chi = 1560 }
 	set_variable = { global.tech_cost@tech_trm_ergonomics_standard_chi = 99 }
@@ -688,7 +687,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_ergonomics_standard_chi }
 
 	#改进人机工效
-	add_to_array = { global.tank_techs_folder = token:tech_trm_ergonomics_improved_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_ergonomics_improved_chi }
 	set_variable = { global.tech_x@tech_trm_ergonomics_improved_chi = 1812 }
 	set_variable = { global.tech_y@tech_trm_ergonomics_improved_chi = 1840 }
 	set_variable = { global.tech_cost@tech_trm_ergonomics_improved_chi = 108 }
@@ -699,7 +698,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_ergonomics_improved_chi }
 
 	#扭杆悬挂
-	add_to_array = { global.tank_techs_folder = token:tech_trm_suspension_torsion_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_suspension_torsion_chi }
 	set_variable = { global.tech_x@tech_trm_suspension_torsion_chi = 1952 }
 	set_variable = { global.tech_y@tech_trm_suspension_torsion_chi = 1000 }
 	set_variable = { global.tech_cost@tech_trm_suspension_torsion_chi = 108 }
@@ -710,7 +709,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_suspension_torsion_chi }
 
 	#双扭杆悬挂
-	add_to_array = { global.tank_techs_folder = token:tech_trm_suspension_torsion_double_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_suspension_torsion_double_chi }
 	set_variable = { global.tech_x@tech_trm_suspension_torsion_double_chi = 1952 }
 	set_variable = { global.tech_y@tech_trm_suspension_torsion_double_chi = 1280 }
 	set_variable = { global.tech_cost@tech_trm_suspension_torsion_double_chi = 108 }
@@ -721,7 +720,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_suspension_torsion_double_chi }
 
 	#标准生产工艺
-	add_to_array = { global.tank_techs_folder = token:tech_trm_tank_construction_standard_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_tank_construction_standard_chi }
 	set_variable = { global.tech_x@tech_trm_tank_construction_standard_chi = 1952 }
 	set_variable = { global.tech_y@tech_trm_tank_construction_standard_chi = 1420 }
 	set_variable = { global.tech_cost@tech_trm_tank_construction_standard_chi = 90 }
@@ -732,7 +731,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_tank_construction_standard_chi }
 
 	#高质量生产工艺
-	add_to_array = { global.tank_techs_folder = token:tech_trm_tank_construction_quality_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_tank_construction_quality_chi }
 	set_variable = { global.tech_x@tech_trm_tank_construction_quality_chi = 1952 }
 	set_variable = { global.tech_y@tech_trm_tank_construction_quality_chi = 1700 }
 	set_variable = { global.tech_cost@tech_trm_tank_construction_quality_chi = 90 }
@@ -743,7 +742,7 @@ instant_effect = {
 	add_to_array = { global.techs_in_category@armor_tech = token:tech_trm_tank_construction_quality_chi }
 
 	#流水线生产工艺
-	add_to_array = { global.tank_techs_folder = token:tech_trm_tank_construction_streamlined_chi }
+	add_to_array = { global.tank_techs_folder_dynamic = token:tech_trm_tank_construction_streamlined_chi }
 	set_variable = { global.tech_x@tech_trm_tank_construction_streamlined_chi = 1952 }
 	set_variable = { global.tech_y@tech_trm_tank_construction_streamlined_chi = 1980 }
 	set_variable = { global.tech_cost@tech_trm_tank_construction_streamlined_chi = 90 }

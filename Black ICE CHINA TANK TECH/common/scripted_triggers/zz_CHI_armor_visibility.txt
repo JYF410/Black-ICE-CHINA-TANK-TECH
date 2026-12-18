@@ -1,0 +1,131 @@
+CHI_armor_tech_visible = {
+	original_tag = CHI
+	has_country_flag = CHI_armor
+	NOT = {
+		OR = {
+			has_country_flag = GER_armor_techs
+			has_country_flag = ITA_armor_techs
+			has_country_flag = JAP_armor_techs
+			has_country_flag = SOV_armor_techs
+			has_country_flag = ENG_armor_techs
+			has_country_flag = FRA_armor_techs
+			has_country_flag = USA_armor_techs
+			has_country_flag = POL_armor_techs
+			has_country_flag = CZE_armor_techs
+			has_country_flag = HUN_armor_techs
+			has_country_flag = SWE_armor_techs
+		}
+	}
+}
+
+v_tech_trm_armour_construction_cast_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_armour_construction_cast_improved_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_armour_construction_cast_partial_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_armour_construction_welded_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_armour_design_partial_sloped_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_armour_design_sloped_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_engine_gasoline_basic_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_engine_gasoline_improved_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_engine_gasoline_interwar_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_engine_radial_improved_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_engine_radial_interwar_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_ergonomics_improved_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_ergonomics_standard_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_gearbox_advanced_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_gearbox_standard_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_NA_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_NA_chi_2 = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_special_cupola_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_special_schwimmpanzer_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_special_tauchpanzer_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_suspension_torsion_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_suspension_torsion_double_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_tank_construction_quality_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_tank_construction_standard_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_tank_construction_streamlined_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_transmission_differential_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_transmission_double_differential_chi = {
+	CHI_armor_tech_visible = yes
+}
+
+v_tech_trm_transmission_twin_transmission_chi = {
+	CHI_armor_tech_visible = yes
+}
